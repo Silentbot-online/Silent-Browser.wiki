@@ -1,0 +1,3 @@
+# Supported Distribution Status
+
+Use the official website for release notices. Do not install a download unless its publisher signature, hash, package identity and version have been verified against an official release record. Windows x64/x86 downloads were historically observed unsigned; ARM64 is declared in packaging scripts but no verified release was found. Android source declares 30.0/code 30, while an older public APK was debug-signed with 1.0/code 1. It is not a verified production upgrade. iOS, macOS and Linux distribution remains unverified. Preserve backups and app data; do not uninstall a working installation merely to bypass a signature mismatch.
