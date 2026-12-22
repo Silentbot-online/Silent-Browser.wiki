@@ -1,0 +1,5 @@
+# Source and Validation
+
+[Android configuration](https://github.com/Silentbot-online/Silent-Browser/blob/main/app/build.gradle.kts) and [desktop package](https://github.com/Silentbot-online/Silent-Browser/blob/main/desktop/package.json) describe source settings. Android declares 30.0/code 30; desktop/root declare 0.8.0. Deployment versions must be verified separately. Source directories include app/, desktop/, public/, docs/ and ops/.
+
+Inspect [Actions runs](https://github.com/Silentbot-online/Silent-Browser/actions) for the exact commit and each job result. CI definitions exist for Android/portal and Windows architecture validation. [PR #2](https://github.com/Silentbot-online/Silent-Browser/pull/2) proposes source and signing provenance safeguards; local YAML, shell syntax and static gates passed, but its exact GitHub runner result was not verified at the review. A debug test is not release certification.
