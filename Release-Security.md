@@ -1,0 +1,3 @@
+# Release Acceptance
+
+Before publishing, require exact source commit, verified CI, platform package/version consistency, publisher certificate, SHA-256 checksum, clean installation/update/uninstallation tests and a documented rollback route. Keep signing credentials, private keys and configuration outside the repository, assets, Wiki and logs. PR #2 proposes verification evidence only, not publication of binaries. Never treat an Android debug signature or unsigned Windows installer as a certified production release. Account and cloud sync integrations require separate runtime verification.
